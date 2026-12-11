@@ -19,12 +19,14 @@ Open the local URL printed by Next.js. The app needs to be served over HTTP; it 
 npm run build
 ```
 
-The static site, including the playlist CSV, is generated in `out/`. For a GitHub Pages project site, set `NEXT_PUBLIC_BASE_PATH` to the repository path before building (for example, `/spotify-bingo`). Leave it unset for a user or organization site served from the domain root.
+The static site, including the playlist CSV, is generated in `out/`. For a GitHub Pages project site, set `NEXT_PUBLIC_BASE_PATH` to the repository path before building (for example, `/p-e-kerstborrel-app`). Leave it unset for a user or organization site served from the domain root.
+
+This repository includes a GitHub Actions workflow that builds and deploys `out/` to GitHub Pages on pushes to `main`. It uses `/p-e-kerstborrel-app` as the base path. Set the Pages source to **GitHub Actions** in the repository's **Settings → Pages**.
 
 PowerShell:
 
 ```powershell
-$env:NEXT_PUBLIC_BASE_PATH = "/spotify-bingo"
+$env:NEXT_PUBLIC_BASE_PATH = "/p-e-kerstborrel-app"
 npm run build
 ```
 
